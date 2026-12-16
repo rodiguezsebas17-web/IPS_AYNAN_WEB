@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>IPS AYNAN - Registrar usuario</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #F8F9FA; display: flex; justify-content: center; padding: 40px; }
+        .card { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.1); width: 100%; max-width: 400px; }
+        h1 { color: #1E3A5F; font-size: 20px; margin-bottom: 20px; }
+        label { font-weight: 600; font-size: 14px; color: #333; display: block; margin-bottom: 4px; }
+        input { width: 100%; padding: 10px; border: 1.5px solid #DEE2E6; border-radius: 8px; margin-bottom: 16px; }
+        button { width: 100%; padding: 12px; border: none; border-radius: 8px; background: #28A745; color: #fff; font-weight: 600; cursor: pointer; }
+        a { display: block; text-align: center; margin-top: 14px; color: #1E3A5F; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Registrar usuario</h1>
+        <form action="usuarios" method="post">
+            <label>Nombre</label>
+            <input type="text" name="nombre" required>
+            <label>Correo</label>
+            <input type="email" name="correo" required>
+            <button type="submit">Guardar</button>
+        </form>
+        <a href="usuarios">Ver lista de usuarios</a>
+    </div>
+</body>
+</html>
